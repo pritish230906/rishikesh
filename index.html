@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameZone - Gaming World</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #10101c;
+    color: white;
+}
+
+header {
+    background: #191929;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #22224b, #541c70);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00e5ff;
+    color: #10101c;
+    padding: 13px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.games {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.games h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #00e5ff;
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: #202035;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 5px 20px #00e5ff55;
+}
+
+.game-image {
+    font-size: 75px;
+    padding: 20px;
+}
+
+.card h3 {
+    margin: 10px;
+}
+
+.card p {
+    color: #bbbbcc;
+    margin-bottom: 20px;
+}
+
+.card button {
+    background: #00e5ff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+footer {
+    background: #191929;
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🎮 GameZone</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>WELCOME TO GAMEZONE</h1>
+    <p>Enter the world of gaming and explore endless adventures!</p>
+    <a href="#games" class="btn">Explore Games</a>
+</section>
+
+<section class="games" id="games">
+    <h2>Popular Games</h2>
+
+    <div class="game-container">
+
+        <div class="card">
+            <div class="game-image">🔫</div>
+            <h3>Battle Royale</h3>
+            <p>Fight, survive and become the champion.</p>
+            <button onclick="playGame('Battle Royale')">Play Now</button>
+        </div>
+
+        <div class="card">
+            <div class="game-image">🏎️</div>
+            <h3>Speed Racing</h3>
+            <p>Race against time and win the challenge.</p>
+            <button onclick="playGame('Speed Racing')">Play Now</button>
+        </div>
+
+        <div class="card">
+            <div class="game-image">⚽</div>
+            <h3>Football Pro</h3>
+            <p>Build your team and score amazing goals.</p>
+            <button onclick="playGame('Football Pro')">Play Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="games" id="about">
+    <h2>About GameZone</h2>
+    <p>Your ultimate destination for gaming entertainment!</p>
+</section>
+
+<footer id="contact">
+    <p>© 2026 GameZone | All Rights Reserved</p>
+    <p>Contact: gamezone@example.com</p>
+</footer>
+
+<script>
+function playGame(game) {
+    alert("Welcome to " + game + "! Game coming soon.");
+}
+</script>
+
+</body>
+</html>
